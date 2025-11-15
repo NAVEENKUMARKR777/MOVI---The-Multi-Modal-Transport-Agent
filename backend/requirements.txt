@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+alembic
+langgraph
+langchain
+langchain-core
+langchain-community
+langchain-openai
+openai
+python-multipart
+pillow
+pytesseract
+numpy
